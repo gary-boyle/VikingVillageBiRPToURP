@@ -1,0 +1,5 @@
+<linker>
+       <assembly fullname="Unity.PerformanceTesting" preserve="all"/>
+	   <assembly fullname="nunit.framework" preserve="all"/>
+	   <assembly fullname="com.unity.test.metadata-manager" preserve="all"/>
+</linker>
