@@ -335,7 +335,7 @@ Material:
     m_Floats:
     - Boolean_b87717974be44e31b61911bdbd3a951c: 0
     - Vector1_4babde9763a447578f6ad83667af1001: 0
-    - Vector1_ad440c58dab6433491532f1da2144f82: 0.51
+    - Vector1_ad440c58dab6433491532f1da2144f82: 0.563
     - Vector1_d3a1a2e335c3421e9bc59ab504957b06: 2
     - _AO: 0
     - _AORemapMax: 0.9999999
@@ -542,7 +542,7 @@ Material:
     - _PeeledBarkUVRangeScale: {r: 0, g: 1, b: 2, a: 0}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
     - _SpecularColor: {r: 1, g: 1, b: 1, a: 1}
-    - _ThicknessRemap: {r: 0.67355376, g: 0.754717, b: 0.3097188, a: 0}
+    - _ThicknessRemap: {r: 0.42337877, g: 0.46226418, b: 0.22895159, a: 0}
     - _Tint: {r: 0.764151, g: 0.764151, b: 0.764151, a: 1}
     - _TransmittanceColor: {r: 1, g: 1, b: 1, a: 1}
     - _UVDetailsMappingMask: {r: 1, g: 0, b: 0, a: 0}
