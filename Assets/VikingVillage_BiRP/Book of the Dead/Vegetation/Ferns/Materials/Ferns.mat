@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Ferns
-  m_Shader: {fileID: -6465566751694194690, guid: 3a0f94e94f296d648996790f713823be,
+  m_Shader: {fileID: -6465566751694194690, guid: cdac903258e3f324b994c0331d222b5f,
     type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
@@ -322,7 +322,7 @@ Material:
     m_Floats:
     - Boolean_b87717974be44e31b61911bdbd3a951c: 0
     - Vector1_4babde9763a447578f6ad83667af1001: 1
-    - Vector1_ad440c58dab6433491532f1da2144f82: 0.609
+    - Vector1_ad440c58dab6433491532f1da2144f82: 0.657
     - Vector1_d3a1a2e335c3421e9bc59ab504957b06: 0.2
     - _AO: 1
     - _AORemapMax: 1
