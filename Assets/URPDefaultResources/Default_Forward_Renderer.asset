@@ -12,13 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b734fa1af9850654eafa822e5001fd0a, type: 3}
   m_Name: OutlineFeature
   m_EditorClassIdentifier: Assembly-CSharp::OutlineFeature
-  m_Active: 1
+  m_Active: 0
   settings:
     outlineMaterial: {fileID: 2100000, guid: 623bf03c696a9824ea36a0c72ca9723f, type: 2}
     outlineLayer:
       serializedVersion: 2
       m_Bits: 262144
-    passEvent: 250
+    passEvent: 300
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -47,7 +47,8 @@ MonoBehaviour:
     probeVolumeBlendStatesCS: {fileID: 0}
   m_RendererFeatures:
   - {fileID: -25519062183233782}
-  m_RendererFeatureMap: 0a3791538c56a5ff
+  - {fileID: 184608103280519758}
+  m_RendererFeatureMap: 0a3791538c56a5ff4eaab18217dc8f02
   m_UseNativeRenderPass: 0
   xrSystemData: {fileID: 0}
   postProcessData: {fileID: 11400000, guid: 41439944d30ece34e96484bdb6645b55, type: 2}
@@ -76,3 +77,22 @@ MonoBehaviour:
   m_DepthTextureFormat: 0
   m_AccurateGbufferNormals: 0
   m_IntermediateTextureMode: 1
+--- !u!114 &184608103280519758
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25c7345c7705f9e4daf52d5369c2a928, type: 3}
+  m_Name: OutlineRendererFeature_RenderGraph
+  m_EditorClassIdentifier: Assembly-CSharp::OutlineRendererFeature_RenderGraph
+  m_Active: 1
+  settings:
+    outlineMaterial: {fileID: 2100000, guid: 623bf03c696a9824ea36a0c72ca9723f, type: 2}
+    outlineLayer:
+      serializedVersion: 2
+      m_Bits: 262144
+    passEvent: 300

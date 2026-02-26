@@ -70410,10 +70410,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1104400805}
     m_Modifications:
-    - target: {fileID: 100002, guid: 9db523a33d0f62640bdac852a07d15c8, type: 3}
-      propertyPath: m_TagString
-      value: OutlineSelectable
-      objectReference: {fileID: 0}
     - target: {fileID: 400002, guid: 9db523a33d0f62640bdac852a07d15c8, type: 3}
       propertyPath: m_RootOrder
       value: 4
