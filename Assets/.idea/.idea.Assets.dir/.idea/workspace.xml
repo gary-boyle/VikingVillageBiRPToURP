@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="1b2b93cb-01f2-4e14-b01f-471dda8c9730" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../.idea/.idea.VikingVillage_BiRP_Original/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/#NVJOB Water Shaders V2/#NVJOB Water Shaders V2/NVWaterShaders.cs" beforeDir="false" afterPath="$PROJECT_DIR$/#NVJOB Water Shaders V2/#NVJOB Water Shaders V2/NVWaterShaders.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/#NVJOB Water Shaders V2/Example Scenes/PostProcessing/Editor/PostProcessingFactory.cs" beforeDir="false" afterPath="$PROJECT_DIR$/#NVJOB Water Shaders V2/Example Scenes/PostProcessing/Editor/PostProcessingFactory.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/UniversalRenderPipelineGlobalSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/UniversalRenderPipelineGlobalSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/VikingVillage_BiRP/Materials/TerrainURP.mat" beforeDir="false" afterPath="$PROJECT_DIR$/VikingVillage_BiRP/Materials/TerrainURP.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/VikingVillage_BiRP/Models/Terrain/Materials/baseplate.mat" beforeDir="false" afterPath="$PROJECT_DIR$/VikingVillage_BiRP/Models/Terrain/Materials/baseplate.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/VikingVillage_BiRP/Scripts/FlyingRigidbodyFirstPersonController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/VikingVillage_BiRP/Scripts/FlyingRigidbodyFirstPersonController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/VikingVillage_BiRP/Standard Assets/Characters/FirstPersonCharacter/Scripts/RigidbodyFirstPersonController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/VikingVillage_BiRP/Standard Assets/Characters/FirstPersonCharacter/Scripts/RigidbodyFirstPersonController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Packages/manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/../Packages/manifest.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Packages/packages-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/../Packages/packages-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProjectSettings/GraphicsSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../ProjectSettings/GraphicsSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProjectSettings/PackageManagerSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../ProjectSettings/PackageManagerSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProjectSettings/ProjectSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../ProjectSettings/ProjectSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProjectSettings/ProjectVersion.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../ProjectSettings/ProjectVersion.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../ProjectSettings/ShaderGraphSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/../ProjectSettings/ShaderGraphSettings.asset" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/#NVJOB Water Shaders V2/Example Scenes/PostProcessing/Editor/PostProcessingFactory.cs" root0="SKIP_HIGHLIGHTING" />
+  </component>
+  <component name="ProjectId" id="3Bl7ssZZ0FLpsFhXHgbuEcz3vvo" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;rider.external.source.directories&quot;: [
+      &quot;C:\\Users\\garyboyle\\AppData\\Roaming\\JetBrains\\Rider2022.3\\resharper-host\\DecompilerCache&quot;,
+      &quot;C:\\Users\\garyboyle\\AppData\\Roaming\\JetBrains\\Rider2022.3\\resharper-host\\SourcesCache&quot;,
+      &quot;C:\\Users\\garyboyle\\AppData\\Local\\Symbols\\src&quot;
+    ]
+  }
+}</component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1b2b93cb-01f2-4e14-b01f-471dda8c9730" name="Changes" comment="" />
+      <created>1775052014599</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1775052014599</updated>
+      <workItem from="1775052016525" duration="82000" />
+      <workItem from="1775052121337" duration="23000" />
+      <workItem from="1775052162817" duration="921000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnityUnitTestConfiguration" currentTestLauncher="NUnit" />
+  <component name="VcsManagerConfiguration">
+    <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+  </component>
+</project>

@@ -193,12 +193,12 @@ public class NVWaterShaders : MonoBehaviour
         if (!reflectionTexture || oldReflectionTextureSize != textureSize)
         {
             if (reflectionTexture) DestroyImmediate(reflectionTexture);
-            reflectionTexture = new RenderTexture(textureSize, textureSize, 16) { name = "__MirrorReflection" + GetInstanceID(), isPowerOfTwo = true, hideFlags = HideFlags.DontSave };
+            reflectionTexture = new RenderTexture(textureSize, textureSize, 16) { name = "__MirrorReflection" + GetEntityId(), isPowerOfTwo = true, hideFlags = HideFlags.DontSave };
             oldReflectionTextureSize = textureSize;
         }
 
         reflectionCamera = reflectionCameras[currentCamera] as Camera;
-        GameObject go = new GameObject("Mirror Refl Camera id" + GetInstanceID() + " for " + currentCamera.GetInstanceID(), typeof(Camera), typeof(Skybox));
+        GameObject go = new GameObject("Mirror Refl Camera id" + GetEntityId() + " for " + currentCamera.GetEntityId(), typeof(Camera), typeof(Skybox));
         reflectionCamera = go.GetComponent<Camera>();
         reflectionCamera.enabled = false;
         reflectionCamera.transform.SetPositionAndRotation(thisTransform.position, thisTransform.rotation);
